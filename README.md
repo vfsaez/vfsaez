@@ -1,10 +1,6 @@
   # Hi, I'm Victor Saez 👋
   **Tech:** Node.js, TypeScript, Java, Python, React, Postgres, MongoDB, Kafka, RabbitMQ, Redis, Kubernetes, AWS/Azure/GCP
 
-  ## About me
-
-  Software engineer with over 8 years of experience architecting cloud-native backends, leading dev teams, and solving complex engineering challenges with Java, Python, Node.js, and distributed systems.
-  
   ## 💼 Professional Journey
   
   | Period | Role | Company |
